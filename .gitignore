@@ -28,9 +28,9 @@ dist-ssr
 ENV/
 env/
 
-node_modules
-.DS_Store
-dist
-dist-ssr
-*.local
+# Environment variables
 .env
+.env.*
+!.env.example
+!.env.template
+!.env.schema
